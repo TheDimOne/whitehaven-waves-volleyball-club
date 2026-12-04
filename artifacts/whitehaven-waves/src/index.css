@@ -1576,3 +1576,54 @@ ul { list-style: none; }
   .ticker__track { animation: none; }
   .hero__ticker { overflow: hidden; }
 }
+
+
+/* Small descriptive hover labels for the appearance controls. */
+.theme-toggle--tooltip,
+.cursor-toggle--tooltip {
+  position: relative;
+}
+.theme-toggle--tooltip::after,
+.cursor-toggle--tooltip::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  z-index: 1200;
+  right: 0;
+  bottom: calc(100% + 10px);
+  width: max-content;
+  max-width: 180px;
+  padding: 0.42rem 0.7rem;
+  border: 1px solid var(--ww-border);
+  border-radius: 6px;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  box-shadow: var(--ww-shadow);
+  font-family: var(--font-condensed);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity 140ms ease, transform 140ms ease, visibility 140ms ease;
+}
+.theme-toggle--tooltip:hover::after,
+.theme-toggle--tooltip:focus-visible::after,
+.cursor-toggle--tooltip:hover::after,
+.cursor-toggle--tooltip:focus-visible::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+@media (hover: none) {
+  .theme-toggle--tooltip::after,
+  .cursor-toggle--tooltip::after { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle--tooltip::after,
+  .cursor-toggle--tooltip::after { transition: none; }
+}
