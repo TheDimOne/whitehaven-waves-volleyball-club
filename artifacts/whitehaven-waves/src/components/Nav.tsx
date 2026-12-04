@@ -112,17 +112,17 @@ export default function Nav({ theme, toggleTheme, customCursorEnabled, toggleCus
           </a>
         </li>
         <li>
-          <button className="theme-toggle" onClick={toggleTheme} aria-label="Toggle dark/light mode" title="Toggle light/dark mode">
+          <button className="theme-toggle theme-toggle--tooltip" onClick={toggleTheme} aria-label={theme === "dark" ? "Dark mode" : "Light mode"} data-tooltip={theme === "dark" ? "Dark mode" : "Light mode"}>
             {theme === "dark" ? "🌊" : "☀️"}
           </button>
         </li>
         <li>
           <button
-            className="theme-toggle cursor-toggle"
+            className="theme-toggle cursor-toggle cursor-toggle--tooltip"
             onClick={toggleCustomCursor}
-            aria-label={customCursorEnabled ? "Turn off custom cursor" : "Turn on custom cursor"}
+            aria-label={customCursorEnabled ? "Custom mouse" : "Default mouse"}
             aria-pressed={customCursorEnabled}
-            title={customCursorEnabled ? "Turn off custom cursor" : "Turn on custom cursor"}
+            data-tooltip={customCursorEnabled ? "Custom mouse" : "Default mouse"}
           >
             {customCursorEnabled
               ? <span className="cursor-toggle__mouse" aria-hidden="true">🖱</span>
