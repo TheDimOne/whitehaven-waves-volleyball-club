@@ -15,14 +15,14 @@ import CustomCursor from "./components/CustomCursor";
 import HideoutWelcome from "./components/HideoutWelcome";
 
 export default function App() {
-  const [customCursorEnabled, setCustomCursorEnabled] = useState(() => localStorage.getItem("ww-custom-cursor") !== "off");
+  const [customCursorEnabled, setCustomCursorEnabled] = useState(() => localStorage.getItem("ww-custom-cursor-v2") === "on");
   const [theme, setTheme] = useState<"dark" | "light">(() => {
     const stored = localStorage.getItem("ww-theme");
     if (stored === "light" || stored === "dark") return stored;
     return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
   });
   useEffect(() => {
-    localStorage.setItem("ww-custom-cursor", customCursorEnabled ? "on" : "off");
+    localStorage.setItem("ww-custom-cursor-v2", customCursorEnabled ? "on" : "off");
   }, [customCursorEnabled]);
   useEffect(() => {
     if (window.location.pathname === "/") {
