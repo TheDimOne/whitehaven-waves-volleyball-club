@@ -1596,7 +1596,7 @@ ul { list-style: none; }
   position: absolute;
   z-index: 1200;
   right: 0;
-  bottom: calc(100% + 10px);
+  top: calc(100% + 10px);
   width: max-content;
   max-width: 180px;
   padding: 0.42rem 0.7rem;
@@ -1615,7 +1615,7 @@ ul { list-style: none; }
   pointer-events: none;
   opacity: 0;
   visibility: hidden;
-  transform: translateY(4px);
+  transform: translateY(-4px);
   transition: opacity 140ms ease, transform 140ms ease, visibility 140ms ease;
 }
 .theme-toggle--tooltip:hover::after,
