@@ -55,7 +55,7 @@ export default function CumbriaLeague2027() {
           </div>
           <figure className="league-poster league-poster--overview reveal">
             <img
-              src="/league-2027-overview.webp"
+              src="/Messenger_creation_1638100041693810.jpeg"
               alt="Cumbrian Recreational Volleyball League 2027 overview poster. It lists six teams, a three-team bi-weekly round robin, a 3 January start and venues at St Bees, Dalston, St John's and University of Cumbria sport halls."
               loading="lazy"
             />
@@ -71,7 +71,7 @@ export default function CumbriaLeague2027() {
           </div>
           <figure className="league-poster league-poster--fixtures reveal">
             <img
-              src="/league-2027-fixtures.webp"
+              src="/Messenger_creation_2439413863459871.jpeg"
               alt="Cumbrian Recreational Volleyball League fixture table showing dates, venues and three teams for each round from 3 January to 9 May."
               loading="lazy"
             />
