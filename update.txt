@@ -2,7 +2,7 @@ WHITEHAVEN WAVES VOLLEYBALL CLUB
 WEBSITE UPDATE GUIDE
 ====================
 
-Last reviewed: 28 November 2026
+Last reviewed: 9 December 2026
 Website: https://whitehavenwaves.co.uk
 Repository: https://github.com/TheDimOne/whitehaven-waves-volleyball-club
 This guide: https://github.com/TheDimOne/whitehaven-waves-volleyball-club/blob/main/update.txt
@@ -52,7 +52,7 @@ https://docs.github.com/en/repositories/working-with-files/managing-files/adding
 Main website source:
 https://github.com/TheDimOne/whitehaven-waves-volleyball-club/tree/main/artifacts/whitehaven-waves/src
 
-Page sections / components:
+League 2027 page component:\nhttps://github.com/TheDimOne/whitehaven-waves-volleyball-club/blob/main/artifacts/whitehaven-waves/src/components/CumbriaLeague2027.tsx\n\nLeague poster images (public folder):\n- league-2027-overview.webp\n- league-2027-fixtures.webp\n\nPage URL: https://whitehavenwaves.co.uk/Cumbria-League-2027\n\nPage sections / components:
 https://github.com/TheDimOne/whitehaven-waves-volleyball-club/tree/main/artifacts/whitehaven-waves/src/components
 
 Images used by the site (imported into components):
@@ -179,14 +179,14 @@ To update a person, change the relevant text inside their entry. To add someone,
 
 Only publish information that the person has agreed can appear publicly. Take particular care with personal details and information about children.
 
-9. UPDATE THE TRAINING SESSION OR SPIKE LINK
+9. UPDATE THE TRAINING SESSION, SPIKE LINK OR LEAGUE PAGE
 --------------------------------------------
 File:
 https://github.com/TheDimOne/whitehaven-waves-volleyball-club/blob/main/artifacts/whitehaven-waves/src/components/Timetable.tsx
 
 The current displayed session is Wednesday, 19:30–21:30. Change the day/time text in this file if the club schedule changes.
 
-The Spike invitation link is also in this file, in the SPIKE_INVITE_URL value near the top. Replace the URL with the current club invitation link if it changes. The Spike app is the club's primary source of truth for session and event updates, so check the live Spike schedule before changing the website.
+The Spike invitation link is also in this file, in the SPIKE_INVITE_URL value near the top. Replace the URL with the current club invitation link if it changes. The Spike app is the club's primary source of truth for session and event updates, so check the live Spike schedule before changing the website.\n\nThe Cumbrian Recreational Volleyball League is a separate competition, not part of the regular Wednesday training timetable. Its dedicated page is /Cumbria-League-2027. The overview and fixture images are stored in the public folder as league-2027-overview.webp and league-2027-fixtures.webp. To replace either poster, upload the replacement image using the exact same filename. The separate league link is displayed below the Wednesday training and Spike information in the Schedule section.
 
 10. UPDATE SOCIAL MEDIA LINKS
 -----------------------------
@@ -249,7 +249,7 @@ Avoid broad find-and-replace operations in the stylesheet. Many sections have th
 
 13. UPDATE SEO DETAILS OR ADD A PAGE
 ------------------------------------
-Current page title, description, canonical URL and social metadata are in:
+Current homepage title, description, canonical URL and social metadata are in:
 https://github.com/TheDimOne/whitehaven-waves-volleyball-club/blob/main/artifacts/whitehaven-waves/index.html
 
 Sitemap:
