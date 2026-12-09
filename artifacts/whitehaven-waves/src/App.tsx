@@ -13,6 +13,7 @@ import BackToTop from "./components/BackToTop";
 import ScrollVolleyball from "./components/ScrollVolleyball";
 import CustomCursor from "./components/CustomCursor";
 import HideoutWelcome from "./components/HideoutWelcome";
+import CumbriaLeague2027 from "./components/CumbriaLeague2027";
 
 export default function App() {
   const [customCursorEnabled, setCustomCursorEnabled] = useState(() => localStorage.getItem("ww-custom-cursor-v2") === "on");
@@ -39,5 +40,26 @@ export default function App() {
     return celebrateAnniversary({ force: demoRequested });
   }, []);
   const toggleTheme = () => setTheme(t => t === "dark" ? "light" : "dark");
-  return <><HideoutWelcome /><Nav theme={theme} toggleTheme={toggleTheme} customCursorEnabled={customCursorEnabled} toggleCustomCursor={() => setCustomCursorEnabled(enabled => !enabled)} /><main><Hero /><About /><Timetable /><Highlights /><Staff /><Contact /></main><Footer /><BackToTop /><ScrollVolleyball /><CustomCursor enabled={customCursorEnabled} /></>;
+  const isLeaguePage = window.location.pathname.toLowerCase().replace(/\\/+$/, "") === "/cumbria-league-2027";
+  useEffect(() => {
+    if (isLeaguePage) {
+      document.title = "Cumbrian Recreational Volleyball League 2027 | Whitehaven Waves";
+      const description = "Whitehaven Waves is proud to take part in the Cumbrian Recreational Volleyball League 2027. View league information, teams, venues and fixtures.";
+      let meta = document.querySelector('meta[name="description"]');
+      if (!meta) {
+        meta = document.createElement("meta");
+        meta.setAttribute("name", "description");
+        document.head.appendChild(meta);
+      }
+      meta.setAttribute("content", description);
+      let canonical = document.querySelector('link[rel="canonical"]');
+      if (!canonical) {
+        canonical = document.createElement("link");
+        canonical.setAttribute("rel", "canonical");
+        document.head.appendChild(canonical);
+      }
+      canonical.setAttribute("href", "https://whitehavenwaves.co.uk/Cumbria-League-2027");
+    }
+  }, [isLeaguePage]);
+  return <><HideoutWelcome /><Nav theme={theme} toggleTheme={toggleTheme} customCursorEnabled={customCursorEnabled} toggleCustomCursor={() => setCustomCursorEnabled(enabled => !enabled)} /><main>{isLeaguePage ? <CumbriaLeague2027 /> : <><Hero /><About /><Timetable /><Highlights /><Staff /><Contact /></>}</main><Footer /><BackToTop /><ScrollVolleyball /><CustomCursor enabled={customCursorEnabled} /></>;
 }
