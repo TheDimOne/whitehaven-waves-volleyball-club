@@ -1920,3 +1920,40 @@ ul { list-style: none; }
     display: inline-flex; width: 44px; height: 44px; min-width: 44px; margin: 1rem .5rem 0 0;
   }
 }
+
+
+/* Mobile hamburger opens a compact dropdown beneath the fixed navigation,
+   rather than a full-height, independently scrollable side panel. */
+@media (max-width: 768px) {
+  .nav { position: fixed; overflow: visible; }
+  .nav__links {
+    position: absolute;
+    top: calc(100% + 0.55rem);
+    right: 0.75rem;
+    left: auto;
+    bottom: auto;
+    width: min(320px, calc(100vw - 1.5rem));
+    max-width: calc(100vw - 1.5rem);
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    overscroll-behavior: auto;
+    padding: 0.75rem 1rem 1rem;
+    border: 1px solid var(--ww-border);
+    border-radius: 14px;
+    background: var(--bg-secondary);
+    box-shadow: 0 14px 38px rgba(0,0,0,.32);
+    transform-origin: top right;
+  }
+  .nav__links > li { flex: 0 0 auto; }
+  .nav__links > li > a.nav__link {
+    min-height: 46px;
+    padding: 0.7rem 0.75rem;
+  }
+  .nav__links > li > a.nav__link--cta {
+    margin-top: 0.5rem;
+  }
+  .nav__links > li > button.theme-toggle {
+    margin-top: 0.75rem;
+  }
+}
