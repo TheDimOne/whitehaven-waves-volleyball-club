@@ -14,7 +14,7 @@ export default defineConfig({
     tailwindcss(),
     {
       name: "whitehaven-home-route",
-      closeBundle() {
+      writeBundle() {
         const outputDir = path.resolve(import.meta.dirname, "dist/public");
         const homeDir = path.join(outputDir, "home");
         fs.mkdirSync(homeDir, { recursive: true });
