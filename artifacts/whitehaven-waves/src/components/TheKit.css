@@ -158,3 +158,64 @@
   .kit-display__message { inset: 23% 2%; padding: 1rem .8rem; }
   .kit-display__copy { font-size: .86rem; }
 }
+
+
+/* Touch screens use click state only: tapping an open kit must always close it. */
+@media (max-width: 760px) and (hover: none) {
+  .kit-display { height: clamp(430px, 112vw, 540px); }
+  .kit-display__image {
+    width: 51%;
+    height: 88%;
+    top: 4%;
+  }
+  .kit-display__image--front {
+    left: 0;
+    right: auto;
+    bottom: auto;
+    transform: translate(0, 0);
+  }
+  .kit-display__image--back {
+    right: 0;
+    left: auto;
+    top: 4%;
+    bottom: auto;
+    transform: translate(0, 0);
+  }
+
+  /* Keep the two kits close together until the user opens the reveal. */
+  .kit-display:not(.is-open):hover .kit-display__image--front,
+  .kit-display:not(.is-open):focus-visible .kit-display__image--front {
+    transform: translate(0, 0);
+  }
+  .kit-display:not(.is-open):hover .kit-display__image--back,
+  .kit-display:not(.is-open):focus-visible .kit-display__image--back {
+    transform: translate(0, 0);
+  }
+  .kit-display:not(.is-open):hover .kit-display__message,
+  .kit-display:not(.is-open):focus-visible .kit-display__message {
+    opacity: 0;
+    transform: translateY(12px) scale(.97);
+  }
+  .kit-display:not(.is-open):hover .kit-display__caption,
+  .kit-display:not(.is-open):hover .kit-display__hint,
+  .kit-display:not(.is-open):focus-visible .kit-display__caption,
+  .kit-display:not(.is-open):focus-visible .kit-display__hint {
+    opacity: 1;
+  }
+
+  .kit-display.is-open .kit-display__image--front {
+    transform: translate(-34%, -2%) scale(.78) rotate(-3deg);
+  }
+  .kit-display.is-open .kit-display__image--back {
+    transform: translate(34%, 2%) scale(.78) rotate(3deg);
+  }
+  .kit-display.is-open .kit-display__message {
+    inset: 27% 5%;
+    padding: 1.1rem .9rem;
+  }
+}
+@media (max-width: 380px) and (hover: none) {
+  .kit-display { height: 460px; }
+  .kit-display__image { width: 52%; }
+  .kit-display.is-open .kit-display__message { inset: 25% 3%; }
+}
