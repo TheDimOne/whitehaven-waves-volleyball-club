@@ -52,7 +52,7 @@ https://docs.github.com/en/repositories/working-with-files/managing-files/adding
 Main website source:
 https://github.com/TheDimOne/whitehaven-waves-volleyball-club/tree/main/artifacts/whitehaven-waves/src
 
-League 2027 page component:\nhttps://github.com/TheDimOne/whitehaven-waves-volleyball-club/blob/main/artifacts/whitehaven-waves/src/components/CumbriaLeague2027.tsx\n\nLeague poster images (public folder):\n- league-2027-overview.webp\n- league-2027-fixtures.webp\n\nPage URL: https://whitehavenwaves.co.uk/Cumbria-League-2027\n\nPage sections / components:
+League 2027 page component:\nhttps://github.com/TheDimOne/whitehaven-waves-volleyball-club/blob/main/artifacts/whitehaven-waves/src/components/CumbriaLeague2027.tsx\n\nLeague poster images (public folder):\n- Messenger_creation_1638100041693810.jpeg\n- Messenger_creation_2439413863459871.jpeg\n\nPage URL: https://whitehavenwaves.co.uk/Cumbria-League-2027\n\nPage sections / components:
 https://github.com/TheDimOne/whitehaven-waves-volleyball-club/tree/main/artifacts/whitehaven-waves/src/components
 
 Images used by the site (imported into components):
@@ -186,7 +186,7 @@ https://github.com/TheDimOne/whitehaven-waves-volleyball-club/blob/main/artifact
 
 The current displayed session is Wednesday, 19:30–21:30. Change the day/time text in this file if the club schedule changes.
 
-The Spike invitation link is also in this file, in the SPIKE_INVITE_URL value near the top. Replace the URL with the current club invitation link if it changes. The Spike app is the club's primary source of truth for session and event updates, so check the live Spike schedule before changing the website.\n\nThe Cumbrian Recreational Volleyball League is a separate competition, not part of the regular Wednesday training timetable. Its dedicated page is /Cumbria-League-2027. The overview and fixture images are stored in the public folder as league-2027-overview.webp and league-2027-fixtures.webp. To replace either poster, upload the replacement image using the exact same filename. The separate league link is displayed below the Wednesday training and Spike information in the Schedule section.
+The Spike invitation link is also in this file, in the SPIKE_INVITE_URL value near the top. Replace the URL with the current club invitation link if it changes. The Spike app is the club's primary source of truth for session and event updates, so check the live Spike schedule before changing the website.\n\nThe Cumbrian Recreational Volleyball League is a separate competition, not part of the regular Wednesday training timetable. Its dedicated page is /Cumbria-League-2027. The overview and fixture images are stored in the public folder as Messenger_creation_1638100041693810.jpeg and Messenger_creation_2439413863459871.jpeg. To replace either poster, upload the replacement image using the exact same filename. The separate league link is displayed below the Wednesday training and Spike information in the Schedule section.
 
 10. UPDATE SOCIAL MEDIA LINKS
 -----------------------------
