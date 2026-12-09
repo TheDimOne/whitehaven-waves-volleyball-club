@@ -1,0 +1,24 @@
+
+/* The Kit page */
+.kit-page { min-height: 100vh; padding-bottom: 6rem; background: var(--bg-primary); }
+.kit-page__hero { position: relative; min-height: 390px; display: flex; align-items: center; overflow: hidden; padding: 8rem 0 4rem; background: linear-gradient(125deg,#082d61 0%,#0f3876 52%,#0e6fb5 100%); }
+.kit-page__hero-inner { position: relative; z-index: 2; width: 100%; }
+.kit-page__back { display: inline-block; margin-bottom: 2rem; color: #d8eaff; font: 600 .95rem var(--font-condensed); letter-spacing: .06em; }
+.kit-page__back:hover { color: #fff; }
+.kit-page__hero .section-label { color: #8bc8ee; }
+.kit-page__title { color: #fff; font: 400 clamp(4rem,10vw,7rem)/.9 var(--font-display); text-transform: uppercase; }
+.kit-page__title em { color: #8bc8ee; font-style: normal; }
+.kit-page__intro { max-width: 680px; margin-top: 1.3rem; color: #edf6ff; font-size: clamp(1.05rem,2vw,1.2rem); line-height: 1.7; }
+.kit-page__hero-wave { position: absolute; z-index: 1; width: 120%; height: 130px; left: -10%; border-radius: 50%; pointer-events: none; }
+.kit-page__hero-wave--one { bottom: -88px; border: 12px solid rgba(140,184,219,.42); transform: rotate(-4deg); }
+.kit-page__hero-wave--two { bottom: -112px; border: 5px solid rgba(255,255,255,.7); transform: rotate(3deg); }
+.kit-page__content { padding-top: 4rem; }
+.kit-page__display { max-width: 1040px; margin: 0 auto; }
+.kit-page__display-heading { margin-bottom: 1.4rem; }
+.kit-page__display-heading h2,.kit-page__statement h2 { color: var(--text-primary); font: 400 clamp(2.4rem,5vw,3.7rem)/1 var(--font-display); text-transform: uppercase; }
+.kit-page__display-heading p,.kit-page__statement p { margin-top: .65rem; color: var(--text-secondary); font-size: 1.05rem; }
+.kit-particle-frame { position: relative; width: 100%; min-height: 360px; overflow: hidden; border: 1px solid var(--ww-border); border-radius: var(--radius-lg); background: radial-gradient(ellipse at 50% 45%,#164d88 0%,#092b59 70%); box-shadow: var(--ww-shadow); }
+.kit-particle-frame canvas { display: block; width: 100%; height: 100%; }
+.kit-page__caption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .75rem; padding: 1rem .25rem; color: var(--text-muted); font: 600 .75rem var(--font-condensed); letter-spacing: .13em; }
+.kit-page__statement { max-width: 780px; margin: 4rem auto 0; padding: 2rem 0 0 1.5rem; border-left: 3px solid var(--ww-accent); }
+@media (max-width: 760px) { .kit-page__hero { min-height: 350px; padding: 7.5rem 0 3.5rem; } .kit-page__content { padding-top: 2.5rem; } .kit-particle-frame { min-height: 280px; } .kit-page__caption { justify-content: flex-start; } .kit-page__statement { margin-top: 2.5rem; } }
