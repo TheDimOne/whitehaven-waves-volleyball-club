@@ -57,7 +57,7 @@ export default function App() {
         canonical.setAttribute("href", "https://whitehavenwaves.co.uk/The-Kit");
         return;
       }
-      document.title = "Cumbrian Recreational Volleyball League 2027 | Whitehaven Waves";
+      document.title = "Competitions · 2027 season | Whitehaven Waves";
       const description = "Whitehaven Waves is proud to take part in the Cumbrian Recreational Volleyball League 2027. View league information, teams, venues and fixtures.";
       let meta = document.querySelector('meta[name="description"]');
       if (!meta) {
