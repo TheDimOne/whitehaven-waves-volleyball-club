@@ -1634,3 +1634,245 @@ ul { list-style: none; }
   .theme-toggle--tooltip::after,
   .cursor-toggle--tooltip::after { transition: none; }
 }
+
+
+/* ============================================================
+   CUMBRIAN RECREATIONAL VOLLEYBALL LEAGUE 2027
+   ============================================================ */
+.league-schedule-promo {
+  position: relative;
+  margin: 3rem auto 0;
+  max-width: 980px;
+  padding: 1.5rem 1.7rem;
+  overflow: hidden;
+  border: 1px solid rgba(82, 165, 216, 0.48);
+  border-left: 5px solid #35b94c;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(115deg, rgba(14, 111, 181, 0.2), rgba(15, 56, 118, 0.62));
+  box-shadow: var(--ww-shadow);
+}
+[data-theme="light"] .league-schedule-promo {
+  background: linear-gradient(115deg, #e7f4ec, #eaf2f9);
+}
+.league-schedule-promo__eyebrow {
+  margin-bottom: 0.65rem;
+  color: #48c95d;
+  font: 700 0.78rem var(--font-condensed);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.league-schedule-promo__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.league-schedule-promo h3 {
+  margin-bottom: 0.35rem;
+  color: var(--text-primary);
+  font: 700 clamp(1.25rem, 2.4vw, 1.8rem) var(--font-condensed);
+  text-transform: uppercase;
+}
+.league-schedule-promo p {
+  max-width: 620px;
+  color: var(--text-secondary);
+}
+.league-schedule-promo__link { flex-shrink: 0; white-space: nowrap; }
+
+.league-page { min-height: 100vh; padding-bottom: 5rem; background: var(--bg-primary); }
+.league-page__hero {
+  position: relative;
+  min-height: 510px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 8.5rem 0 5rem;
+  background: linear-gradient(145deg, #07532f 0%, #0b7041 34%, #0f3876 35%, #0b3268 100%);
+  isolation: isolate;
+}
+.league-page__hero::before,
+.league-page__hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -8%;
+  width: 116%;
+  height: 115px;
+  border: 15px solid rgba(255,255,255,.95);
+  border-left: 0;
+  border-right: 0;
+  border-radius: 50%;
+  transform: rotate(-3deg);
+}
+.league-page__hero::before { bottom: -70px; background: #0c8a45; }
+.league-page__hero::after { top: -95px; background: rgba(16, 123, 64, .55); }
+.league-page__hero-wave {
+  position: absolute;
+  z-index: -1;
+  width: 120%;
+  height: 180px;
+  left: -10%;
+  border-radius: 50%;
+  opacity: .32;
+  pointer-events: none;
+}
+.league-page__hero-wave--one { bottom: 12%; border-top: 3px solid #8edb36; transform: rotate(4deg); }
+.league-page__hero-wave--two { bottom: 4%; border-top: 8px solid #fff; transform: rotate(-2deg); opacity: .8; }
+.league-page__hero-inner { width: 100%; position: relative; z-index: 1; }
+.league-page__back {
+  display: inline-block;
+  margin-bottom: 2.6rem;
+  color: #fff;
+  font: 600 .95rem var(--font-condensed);
+  letter-spacing: .06em;
+}
+.league-page__back:hover { color: #b9f06b; }
+.league-page__hero .section-label { color: #a9e95d; }
+.league-page__title {
+  max-width: 950px;
+  color: #fff;
+  font: 400 clamp(3.1rem, 8vw, 6.8rem)/.92 var(--font-display);
+  letter-spacing: .025em;
+  text-transform: uppercase;
+  text-shadow: 0 5px 0 rgba(0,0,0,.18);
+}
+.league-page__title em { display: block; color: #a9e95d; font-style: normal; }
+.league-page__intro {
+  max-width: 760px;
+  margin-top: 1.7rem;
+  color: rgba(255,255,255,.92);
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+}
+.league-page__hero-note {
+  display: inline-flex;
+  align-items: center;
+  gap: .8rem;
+  margin-top: 2rem;
+  padding: .55rem 1rem .55rem .6rem;
+  border: 1px solid rgba(255,255,255,.7);
+  border-radius: 999px;
+  background: rgba(2,39,77,.48);
+  color: #fff;
+  font: 600 .9rem var(--font-condensed);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.league-page__note-mark {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 38px;
+  border-radius: 999px;
+  background: #80c92d;
+  color: #092d5a;
+  font-weight: 700;
+}
+.league-page__content { padding-top: 4.5rem; }
+.league-page__intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.3rem;
+}
+.league-info-card {
+  position: relative;
+  padding: 2rem;
+  border: 1px solid var(--ww-border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  box-shadow: var(--ww-shadow);
+  overflow: hidden;
+}
+.league-info-card::after {
+  content: "";
+  position: absolute;
+  right: -55px;
+  bottom: -85px;
+  width: 210px;
+  height: 140px;
+  border: 12px solid rgba(23,141,212,.18);
+  border-radius: 50%;
+  transform: rotate(-12deg);
+}
+.league-info-card--accent { border-top: 4px solid #39b84d; }
+.league-info-card__number {
+  color: var(--ww-accent);
+  font: 400 2.4rem var(--font-display);
+}
+.league-info-card h2 {
+  margin: .3rem 0 .7rem;
+  color: var(--text-primary);
+  font: 400 2rem/1.05 var(--font-display);
+  text-transform: uppercase;
+}
+.league-info-card p { max-width: 560px; color: var(--text-secondary); }
+.league-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+.league-facts li { display: flex; flex-direction: column; gap: .1rem; }
+.league-facts strong { color: #40bd54; font: 400 1.7rem var(--font-display); }
+.league-facts span { color: var(--text-secondary); font-size: .9rem; line-height: 1.25; }
+.league-gallery-section { padding-top: 5.5rem; }
+.league-gallery-section--fixtures { padding-top: 4.5rem; }
+.league-section-heading { margin-bottom: 1.5rem; }
+.league-section-heading .section-title { margin-bottom: .5rem; }
+.league-section-heading p { color: var(--text-secondary); }
+.league-poster {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: clamp(.5rem, 1.5vw, 1rem);
+  border: 1px solid var(--ww-border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  box-shadow: var(--ww-shadow);
+}
+.league-poster img { width: 100%; height: auto; border-radius: calc(var(--radius-lg) - 6px); }
+.league-poster--overview { max-width: 620px; }
+.league-poster--fixtures { max-width: 980px; }
+.league-poster figcaption {
+  padding: .8rem .4rem .25rem;
+  color: var(--text-muted);
+  font-size: .88rem;
+  text-align: center;
+}
+.league-page__closing {
+  position: relative;
+  margin-top: 5rem;
+  padding: clamp(2rem, 6vw, 4rem);
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(120deg, #07532f, #0e6b43 46%, #0f3876 46%, #0b3268);
+  color: #fff;
+  isolation: isolate;
+}
+.league-page__closing-wave {
+  position: absolute;
+  z-index: -1;
+  width: 120%;
+  height: 150px;
+  left: -10%;
+  bottom: -90px;
+  border: 14px solid #8edb36;
+  border-radius: 50%;
+  transform: rotate(-4deg);
+  opacity: .7;
+}
+.league-page__closing .section-label { color: #a9e95d; }
+.league-page__closing h2 {
+  max-width: 700px;
+  margin: .3rem 0 .7rem;
+  color: #fff;
+  font: 400 clamp(2.5rem, 5vw, 4rem)/.98 var(--font-display);
+  text-transform: uppercase;
+}
+.league-page__closing p { max-width: 650px; margin-bottom: 1.5rem; color: rgba(255,255,255,.88); }
+.league-page__closing .btn { background: #8edb36; color: #082f60; box-shadow: none; }
+.league-page__closing .btn:hover { background: #b2ef70; color: #082f60; }
+
+@media (max-width: 760px) {
+  .league-schedule-promo__content { align-items: flex-start; flex-direction: column; }
+  .league-schedule-promo__link { white-space: normal; }
+  .league-page__hero { min-height: 560px; padding: 7.5rem 0 4rem; }
+  .league-page__back { margin-bottom: 2rem; }
+  .league-page__intro-grid { grid-template-columns: 1fr; }
+  .league-page__content { padding-top: 2.5rem; }
+  .league-gallery-section, .league-gallery-section--fixtures { padding-top: 3.5rem; }
+  .league-page__closing { margin-top: 3.5rem; }
+}
