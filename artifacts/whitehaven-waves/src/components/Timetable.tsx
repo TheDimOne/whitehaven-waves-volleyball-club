@@ -52,7 +52,7 @@ export default function Timetable() {
               <p>Whitehaven Waves is taking part in the county-wide recreational league. This is a separate competition from our regular Wednesday training sessions.</p>
             </div>
             <a className="btn btn--primary league-schedule-promo__link" href="/Cumbria-League-2027">
-              Explore the 2027 League <span aria-hidden="true">→</span>
+              Competitions · 2027 season <span aria-hidden="true">→</span>
             </a>
           </div>
         </div>
