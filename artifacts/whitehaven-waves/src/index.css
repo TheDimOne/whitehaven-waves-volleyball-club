@@ -1876,3 +1876,30 @@ ul { list-style: none; }
   .league-gallery-section, .league-gallery-section--fixtures { padding-top: 3.5rem; }
   .league-page__closing { margin-top: 3.5rem; }
 }
+
+
+/* Keep the league introduction readable over the decorative hero artwork. */
+.league-page__intro {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  margin-top: 1.7rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, .38);
+  border-left: 5px solid #8edb36;
+  border-radius: 14px;
+  background: rgba(3, 29, 63, .94);
+  color: #fff !important;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  line-height: 1.65;
+  text-shadow: none;
+  box-shadow: 0 12px 32px rgba(0, 15, 38, .3);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+@media (max-width: 600px) {
+  .league-page__intro {
+    padding: 1rem 1.1rem;
+    line-height: 1.55;
+  }
+}
