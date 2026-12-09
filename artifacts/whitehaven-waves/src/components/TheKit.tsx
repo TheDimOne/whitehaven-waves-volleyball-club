@@ -1,42 +1,9 @@
 import { useState } from "react";
 import "./TheKit.css";
 
-type KitRevealCardProps = {
-  image: string;
-  side: "Front" | "Back";
-};
-
-function KitRevealCard({ image, side }: KitRevealCardProps) {
+export default function TheKit() {
   const [isOpen, setIsOpen] = useState(false);
 
-  return (
-    <button
-      type="button"
-      className={`kit-card${isOpen ? " is-open" : ""}`}
-      onClick={() => setIsOpen((open) => !open)}
-      aria-label={`Reveal the Whitehaven Waves club message from the kit ${side.toLowerCase()}`}
-      aria-expanded={isOpen}
-    >
-      <span className="kit-card__reveal" aria-hidden="true">
-        <span className="kit-card__reveal-kicker">One club · One identity</span>
-        <span className="kit-card__reveal-title">Wear the waves.</span>
-        <span className="kit-card__reveal-copy">
-          Whether we are training in Whitehaven or representing the club across
-          Cumbria, our kit is part of what brings the team together.
-        </span>
-      </span>
-
-      <img className="kit-card__piece kit-card__piece--upper" src={image} alt="" draggable={false} />
-      <img className="kit-card__piece kit-card__piece--lower" src={image} alt="" draggable={false} />
-      <span className="kit-card__label">{side} of the kit</span>
-      <span className="kit-card__hint" aria-hidden="true">
-        {isOpen ? "Click to close" : "Hover to reveal"}
-      </span>
-    </button>
-  );
-}
-
-export default function TheKit() {
   return (
     <section className="kit-page">
       <div className="kit-page__hero">
@@ -57,13 +24,36 @@ export default function TheKit() {
         <div className="kit-page__display-heading">
           <span className="section-label">Whitehaven Waves · Official club kit</span>
           <h2>Made to represent.</h2>
-          <p>Hover over either side of the kit to reveal what brings us together.</p>
+          <p>Move over the kit or select it to reveal what brings us together.</p>
         </div>
 
-        <div className="kit-page__grid">
-          <KitRevealCard image="/KitFront.png" side="Front" />
-          <KitRevealCard image="/KitBack.png" side="Back" />
-        </div>
+        <button
+          type="button"
+          className={`kit-display${isOpen ? " is-open" : ""}`}
+          onClick={() => setIsOpen((open) => !open)}
+          aria-expanded={isOpen}
+          aria-label={isOpen ? "Hide the Whitehaven Waves club message" : "Reveal the Whitehaven Waves club message"}
+        >
+          <span className="kit-display__message">
+            <span className="kit-display__kicker">One club · One identity</span>
+            <span className="kit-display__title">Wear the waves.</span>
+            <span className="kit-display__copy">
+              Whether we are training in Whitehaven or representing the club across
+              Cumbria, our kit is part of what brings the team together.
+            </span>
+          </span>
+
+          <span className="kit-display__image kit-display__image--front">
+            <img src="/KitFront.png" alt="Front of the Whitehaven Waves club kit" draggable={false} />
+          </span>
+          <span className="kit-display__image kit-display__image--back">
+            <img src="/KitBack.png" alt="Back of the Whitehaven Waves club kit" draggable={false} />
+          </span>
+
+          <span className="kit-display__caption kit-display__caption--front">Front</span>
+          <span className="kit-display__caption kit-display__caption--back">Back</span>
+          <span className="kit-display__hint">{isOpen ? "Select to close" : "Hover or select to reveal"}</span>
+        </button>
       </div>
     </section>
   );
