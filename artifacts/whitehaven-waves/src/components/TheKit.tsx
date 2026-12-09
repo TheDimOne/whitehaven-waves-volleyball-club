@@ -1,3 +1,4 @@
+import "./TheKit.css";
 import { DotMatter } from "@dotmatter/react";
 import { halftoneEffect } from "@dotmatter/shaders";
 
