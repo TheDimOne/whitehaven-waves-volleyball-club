@@ -135,6 +135,19 @@ To replace an image, upload the new image into the same folder with the same fil
 
 Use a suitably large image so it remains clear on wide screens. Compress images before uploading; very large images slow the website, particularly on mobile. Use images the club owns or has permission to publish. Do not upload private member, child or safeguarding images without the appropriate permissions.
 
+WHO WE ARE PHOTO CAROUSEL
+-------------------------
+The Who We Are photo carousel is managed in:
+https://github.com/TheDimOne/whitehaven-waves-volleyball-club/blob/main/artifacts/whitehaven-waves/src/components/About.tsx
+
+Its four public image files are:
+- outdoor-volleyball-team.jpeg — outdoor team photograph
+- indoor-volleyball-session.jpeg — indoor volleyball session
+- unily-tournament-team.jpeg — team photograph at the UNILY tournament
+- team-social-evening.png — team social photograph
+
+The carousel uses the full image (object-fit: contain) so people and important details are not cropped. To replace a photograph, upload the replacement to the public folder using the same filename. The carousel captions and image descriptions are set in About.tsx. Gallery sizing and movement are styled in index.css.
+
 6. CHANGE THE CUSTOM MOUSE POINTER
 ----------------------------------
 These two images control the custom pointer:

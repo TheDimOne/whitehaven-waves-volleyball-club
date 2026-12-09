@@ -21,29 +21,32 @@ function StatCounter({
 }
 
 const galleryItems = [
-  { emoji: "🏐", caption: "Match Day" },
-  { emoji: "💪", caption: "Training Session" },
-  { emoji: "🏆", caption: "Championship Run" },
-  { emoji: "🤝", caption: "Team Spirit" },
-  { emoji: "🎉", caption: "Victory Celebration" },
-  { emoji: "🏐", caption: "Match Day" },
-  { emoji: "💪", caption: "Training Session" },
-  { emoji: "🏆", caption: "Championship Run" },
-  { emoji: "🤝", caption: "Team Spirit" },
-  { emoji: "🎉", caption: "Victory Celebration" },
-];
-
-const galleryColors = [
-  "linear-gradient(135deg,#0f3876,#0d407e)",
-  "linear-gradient(135deg,#0e6fb5,#0f3876)",
-  "linear-gradient(135deg,#0d407e,#0f3876)",
-  "linear-gradient(135deg,#0e7cc3,#0e6fb5)",
-  "linear-gradient(135deg,#0f3876,#0e6fb5)",
+  {
+    src: "/outdoor-volleyball-team.jpeg",
+    alt: "Whitehaven Waves players together at an outdoor volleyball event",
+    caption: "Outdoor Volleyball",
+  },
+  {
+    src: "/indoor-volleyball-session.jpeg",
+    alt: "Players taking part in an indoor volleyball session",
+    caption: "Indoor Volleyball",
+  },
+  {
+    src: "/unily-tournament-team.jpeg",
+    alt: "Whitehaven Waves players at the UNILY volleyball tournament",
+    caption: "UNILY Tournament",
+  },
+  {
+    src: "/team-social-evening.png",
+    alt: "Whitehaven Waves teammates spending time together after an event",
+    caption: "Team Social",
+  },
 ];
 
 export default function About() {
   const ref = useScrollReveal();
   const yearsActive = getYearsActive();
+  const loopingGalleryItems = [...galleryItems, ...galleryItems];
 
   return (
     <section className="section about" id="about" ref={ref}>
@@ -64,15 +67,16 @@ export default function About() {
           <div className="about__gallery reveal reveal--right">
             <div className="gallery-scroll">
               <div className="gallery-scroll__track">
-                {galleryItems.map((item, i) => (
-                  <div
-                    key={i}
-                    className="gallery-card"
-                    style={{ background: galleryColors[i % galleryColors.length] }}
-                  >
-                    <div className="gallery-card__inner">{item.emoji}</div>
-                    <span className="gallery-card__caption">{item.caption}</span>
-                  </div>
+                {loopingGalleryItems.map((item, i) => (
+                  <figure key={`${item.src}-${i}`} className="gallery-card">
+                    <img
+                      className="gallery-card__image"
+                      src={item.src}
+                      alt={item.alt}
+                      loading="lazy"
+                    />
+                    <figcaption className="gallery-card__caption">{item.caption}</figcaption>
+                  </figure>
                 ))}
               </div>
             </div>
