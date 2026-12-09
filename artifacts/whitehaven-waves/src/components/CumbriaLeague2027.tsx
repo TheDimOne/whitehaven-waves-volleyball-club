@@ -14,7 +14,7 @@ export default function CumbriaLeague2027() {
           <h1 className="league-page__title">Cumbrian Recreational <em>Volleyball League</em></h1>
           <p className="league-page__intro">
             We are proud that Whitehaven Waves is a contributor and participating team in the
-            Cumbrian Recreational Volleyball League. The league brings recreational teams from
+            Cumbrian Recreational Volleyball League. The league brings teams from
             across Cumbria together for regular competition, shared venues and a round-robin format.
           </p>
           <div className="league-page__hero-note">
