@@ -33,8 +33,8 @@ export default function TheKit() {
               alt="Whitehaven Waves volleyball club jersey"
               pointerMode="repel"
               ambient={{ mode: "wave", strength: 0.3 }}
-              effectOptions={{ colorMode: 0 }}
-              style={{ display: "block", width: "100%", height: "100%", touchAction: "pan-y" }}
+              effectOptions={{ colorMode: "source" }}
+              style={{ display: "block", width: "100%", aspectRatio: "16 / 10", touchAction: "pan-y" }}
             />
           </div>
           <div className="kit-page__caption">
