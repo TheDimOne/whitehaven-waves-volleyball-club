@@ -19,6 +19,9 @@ export default defineConfig({
         const homeDir = path.join(outputDir, "home");
         fs.mkdirSync(homeDir, { recursive: true });
         fs.copyFileSync(path.join(outputDir, "index.html"), path.join(homeDir, "index.html"));
+        const leagueDir = path.join(outputDir, "Cumbria-League-2027");
+        fs.mkdirSync(leagueDir, { recursive: true });
+        fs.copyFileSync(path.join(outputDir, "index.html"), path.join(leagueDir, "index.html"));
       },
     },
   ],
