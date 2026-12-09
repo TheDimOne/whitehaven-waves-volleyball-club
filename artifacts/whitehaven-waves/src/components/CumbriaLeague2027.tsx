@@ -11,7 +11,7 @@ export default function CumbriaLeague2027() {
         <div className="container league-page__hero-inner">
           <a className="league-page__back" href="/home#timetable">← Back to club schedule</a>
           <span className="section-label">County competition · 2027</span>
-          <h1 className="league-page__title">Cumbrian Recreational <em>Volleyball League</em></h1>
+          <h1 className="league-page__title">Competitions · 2027 season</h1>
           <p className="league-page__intro">
             We are proud that Whitehaven Waves is a contributor and participating team in the
             Cumbrian Recreational Volleyball League. The league brings teams from
