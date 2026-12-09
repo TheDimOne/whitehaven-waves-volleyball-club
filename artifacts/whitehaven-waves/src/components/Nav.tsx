@@ -105,7 +105,7 @@ export default function Nav({ theme, toggleTheme, customCursorEnabled, toggleCus
           <li key={link.href}>
             <a
               href={link.href}
-              className={`nav__link${activeSection === link.href.slice(1) ? " nav__link--active" : ""}`}
+              className={`nav__link${activeSection === link.href.split("#")[1] ? " nav__link--active" : ""}`}
               onClick={e => handleLinkClick(e, link.href)}
             >
               {link.label}
