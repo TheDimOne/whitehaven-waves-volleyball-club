@@ -12,6 +12,7 @@ const links = [
   { href: "/home#about", label: "About" },
   { href: "/home#timetable", label: "Timetable" },
   { href: "/home#highlights", label: "Highlights" },
+  { href: "/The-Kit", label: "The Kit" },
   { href: "/home#staff", label: "Staff" },
 ];
 
@@ -56,6 +57,7 @@ export default function Nav({ theme, toggleTheme, customCursorEnabled, toggleCus
   const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
     setMenuOpen(false);
+    if (href === "/The-Kit") { window.location.href = href; return; }
     if (href.startsWith("/home#")) {
       if (window.location.pathname !== "/home" && window.location.pathname !== "/home/") {
         window.location.href = href;
