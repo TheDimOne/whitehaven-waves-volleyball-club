@@ -32,7 +32,12 @@ export default function Footer() {
           <ul>
             {["about", "timetable", "highlights", "staff", "contact"].map(id => (
               <li key={id}>
-                <a href={`#${id}`} onClick={e => { e.preventDefault(); scrollTo(id); }}>
+                <a href={`/home#${id}`} onClick={e => {
+                  if (window.location.pathname === "/home" || window.location.pathname === "/home/") {
+                    e.preventDefault();
+                    scrollTo(id);
+                  }
+                }}>
                   {id.charAt(0).toUpperCase() + id.slice(1)}
                 </a>
               </li>
