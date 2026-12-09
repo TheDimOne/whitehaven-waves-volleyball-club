@@ -22,6 +22,9 @@ export default defineConfig({
         const leagueDir = path.join(outputDir, "Cumbria-League-2027");
         fs.mkdirSync(leagueDir, { recursive: true });
         fs.copyFileSync(path.join(outputDir, "index.html"), path.join(leagueDir, "index.html"));
+        const kitDir = path.join(outputDir, "The-Kit");
+        fs.mkdirSync(kitDir, { recursive: true });
+        fs.copyFileSync(path.join(outputDir, "index.html"), path.join(kitDir, "index.html"));
       },
     },
   ],
