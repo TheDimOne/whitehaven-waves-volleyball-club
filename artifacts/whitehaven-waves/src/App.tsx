@@ -40,7 +40,7 @@ export default function App() {
     return celebrateAnniversary({ force: demoRequested });
   }, []);
   const toggleTheme = () => setTheme(t => t === "dark" ? "light" : "dark");
-  const isLeaguePage = window.location.pathname.toLowerCase().replace(/\\/+$/, "") === "/cumbria-league-2027";
+  const isLeaguePage = window.location.pathname.toLowerCase().replace(/\/+$/, "") === "/cumbria-league-2027";
   useEffect(() => {
     if (isLeaguePage) {
       document.title = "Cumbrian Recreational Volleyball League 2027 | Whitehaven Waves";
