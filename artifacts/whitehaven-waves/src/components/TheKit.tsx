@@ -27,6 +27,7 @@ export default function TheKit() {
             <p>Move your pointer across the jersey to interact with the particles.</p>
           </div>
           <div className="kit-particle-frame">
+            <img className="kit-particle-fallback" src="/kit/whitehaven-waves-jersey.webp" alt="Whitehaven Waves volleyball club jersey" loading="eager" />
             <DotMatter
               src="/kit/whitehaven-waves-jersey.webp"
               effect={halftoneEffect}
@@ -34,7 +35,7 @@ export default function TheKit() {
               pointerMode="repel"
               ambient={{ mode: "wave", strength: 0.3 }}
               effectOptions={{ colorMode: 0 }}
-              style={{ width: "100%", height: "100%", minHeight: "360px", aspectRatio: "720 / 517", touchAction: "pan-y" }}
+              style={{ position: "absolute", inset: 0, width: "100%", height: "100%", minHeight: "360px", touchAction: "pan-y" }}
             />
           </div>
           <div className="kit-page__caption">
