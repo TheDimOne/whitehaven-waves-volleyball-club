@@ -9,10 +9,10 @@ interface NavProps {
 }
 
 const links = [
-  { href: "#about", label: "About" },
-  { href: "#timetable", label: "Timetable" },
-  { href: "#highlights", label: "Highlights" },
-  { href: "#staff", label: "Staff" },
+  { href: "/home#about", label: "About" },
+  { href: "/home#timetable", label: "Timetable" },
+  { href: "/home#highlights", label: "Highlights" },
+  { href: "/home#staff", label: "Staff" },
 ];
 
 export default function Nav({ theme, toggleTheme, customCursorEnabled, toggleCustomCursor }: NavProps) {
@@ -56,6 +56,16 @@ export default function Nav({ theme, toggleTheme, customCursorEnabled, toggleCus
   const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
     setMenuOpen(false);
+    if (href.startsWith("/home#")) {
+      if (window.location.pathname !== "/home" && window.location.pathname !== "/home/") {
+        window.location.href = href;
+        return;
+      }
+      const id = href.split("#")[1];
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
     const id = href.slice(1);
     const el = document.getElementById(id);
     if (el) el.scrollIntoView({ behavior: "smooth" });
@@ -104,9 +114,9 @@ export default function Nav({ theme, toggleTheme, customCursorEnabled, toggleCus
         ))}
         <li>
           <a
-            href="#contact"
+            href="/home#contact"
             className="nav__link nav__link--cta"
-            onClick={e => handleLinkClick(e, "#contact")}
+            onClick={e => handleLinkClick(e, "/home#contact")}
           >
             Contact
           </a>
