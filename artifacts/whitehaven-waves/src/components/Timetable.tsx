@@ -43,6 +43,19 @@ export default function Timetable() {
             <span>SPIKE</span>
           </a>
         </div>
+
+        <div className="league-schedule-promo reveal">
+          <div className="league-schedule-promo__eyebrow">Separate competition · 2027 season</div>
+          <div className="league-schedule-promo__content">
+            <div>
+              <h3>Cumbrian Recreational Volleyball League</h3>
+              <p>Whitehaven Waves is taking part in the county-wide recreational league. This is a separate competition from our regular Wednesday training sessions.</p>
+            </div>
+            <a className="btn btn--primary league-schedule-promo__link" href="/Cumbria-League-2027">
+              Explore the 2027 League <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
       </div>
       <div className="wave-divider wave-divider--bottom" />
     </section>
